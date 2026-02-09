@@ -1,4 +1,4 @@
-require_relative "repl.rb"
+require_relative "./repl.rb"
 
 if ARGV.delete("-l")
   # [Num] prints as 1\n2\n3 (default from file)

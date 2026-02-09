@@ -1,3 +1,13 @@
+require_relative "./lex.rb"
+require_relative "./error.rb"
+require_relative "./escape.rb"
+require_relative "./version.rb"
+require_relative "./ops.rb"
+require_relative "./parse.rb"
+require_relative "./ir.rb"
+require_relative "./infer.rb"
+require_relative "./lazylib.rb"
+
 # Set ruby file coding (with top comment) and IO to operate on bytes.
 # This is done so that everything is simply bytes in Atlas, but will display
 # properly even if using fancy unicode chars in another encoding (lengths/etc will be off though).
@@ -6,7 +16,7 @@
 Encoding.default_external="ASCII-8BIT"
 Encoding.default_internal="ASCII-8BIT"
 
-Dir[__dir__+"/*.rb"].each{|f| require_relative f }
+# Dir[__dir__+"/*.rb"].each{|f| require_relative f }
 
 def repl(input=nil)
   context={}
