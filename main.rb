@@ -1,5 +1,3 @@
-#!/usr/bin/env ruby
-
 require_relative "repl.rb"
 
 if ARGV.delete("-l")
