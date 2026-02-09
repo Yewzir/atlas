@@ -1,4 +1,3 @@
-# -*- coding: ISO-8859-1 -*-
 require_relative "./type.rb"
 require_relative "./spec.rb"
 

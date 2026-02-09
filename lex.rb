@@ -1,4 +1,3 @@
-# -*- coding: ISO-8859-1 -*-
 class Token < Struct.new(:str,:char_no,:line_no)
   def ensure_name
     raise ParseError.new("cannot set %p (not an id)" % self.str, self) unless IdRx =~ str

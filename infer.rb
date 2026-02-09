@@ -1,5 +1,3 @@
-# -*- coding: ISO-8859-1 -*-
-
 def all_nodes(root)
   all = []
   dfs(root){|node| all << node}

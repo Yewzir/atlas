@@ -1,4 +1,3 @@
-# -*- coding: ISO-8859-1 -*-
 AST = Struct.new(:op,:args,:token,:is_flipped)
 
 def parse_line(tokens)
