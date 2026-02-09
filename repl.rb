@@ -1,11 +1,10 @@
-# -*- coding: ISO-8859-1 -*-
 # Set ruby file coding (with top comment) and IO to operate on bytes.
 # This is done so that everything is simply bytes in Atlas, but will display
 # properly even if using fancy unicode chars in another encoding (lengths/etc will be off though).
 # It is important for all encodings to match otherwise will get runtime errors when using
 # fancy characters.
-Encoding.default_external="iso-8859-1"
-Encoding.default_internal="iso-8859-1"
+Encoding.default_external="ASCII-8BIT"
+Encoding.default_internal="ASCII-8BIT"
 
 Dir[__dir__+"/*.rb"].each{|f| require_relative f }
 
